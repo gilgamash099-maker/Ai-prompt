@@ -1,0 +1,6 @@
+{
+  "name": "Prompt Enhancer",
+  "description": "Enhance prompts with custom styles, YouTube Shorts Content Creator (56 niches, 55+ quick presets, retention hooks, storyboard), Template Library, and Veo 3 Video Studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

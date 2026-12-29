@@ -1,0 +1,54 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Prompt Card background (inside safe area) -->
+    <path
+        android:pathData="M28,34 C28,30.7 30.7,28 34,28 L74,28 C77.3,28 80,30.7 80,34 L80,74 C80,77.3 77.3,80 74,80 L34,80 C30.7,80 28,77.3 28,74 Z"
+        android:fillColor="#221C3D"
+        android:strokeWidth="1.5"
+        android:strokeColor="#5B3EA9" />
+
+    <!-- Text prompt lines inside card -->
+    <path
+        android:pathData="M35,38 L60,38 M35,46 L73,46 M35,54 L68,54 M35,62 L52,62"
+        android:strokeWidth="2.5"
+        android:strokeColor="#4A3B7A"
+        android:strokeLineCap="round" />
+
+    <!-- Enhanced prompt active accent line -->
+    <path
+        android:pathData="M35,70 L58,70"
+        android:strokeWidth="2.5"
+        android:strokeColor="#38BDF8"
+        android:strokeLineCap="round" />
+
+    <!-- Central Magical Enhancement Star (4-point sparkle) -->
+    <path
+        android:pathData="M66,38 C66,45 60,49 52,50 C60,51 66,55 66,62 C66,55 72,51 80,50 C72,49 66,45 66,38 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="52"
+                android:startY="38"
+                android:endX="80"
+                android:endY="62"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#38BDF8" />
+                <item android:offset="0.5" android:color="#818CF8" />
+                <item android:offset="1.0" android:color="#C084FC" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Small accent sparkle star top-left -->
+    <path
+        android:pathData="M38,24 C38,27.5 35.5,29.5 32,30 C35.5,30.5 38,32.5 38,36 C38,32.5 40.5,30.5 44,30 C40.5,29.5 38,27.5 38,24 Z"
+        android:fillColor="#F472B6" />
+
+    <!-- Tiny sparkle star bottom-right -->
+    <path
+        android:pathData="M78,68 C78,70 76.5,71.5 74,72 C76.5,72.5 78,74 78,76 C78,74 79.5,72.5 82,72 C79.5,71.5 78,70 78,68 Z"
+        android:fillColor="#38BDF8" />
+</vector>
